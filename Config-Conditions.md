@@ -1,5 +1,4 @@
-# Config conditions
-## Attribute Condition
+# Attribute Condition
 The attribute condition lets you check a mob's current attributes such as HP or attack damage with a double(decimal) comparator.
 
 The double comparator functions like so: "<comparator> <decimal/integer>". 
