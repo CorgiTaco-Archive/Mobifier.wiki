@@ -13,7 +13,7 @@ The structure of the config is as follows:
         "attributesMultipliers": { // Modify this mob's attributes if the conditions are met.
           "minecraft:generic.movement_speed": "*1",
           "minecraft:generic.attack_speed": "*1",
-          "minecraft:generic.attack_damage": "*2",
+          "minecraft:generic.attack_damage": "*2", // We want to make husks hit 2x stronger if they're in a desert.
           "minecraft:generic.armor": "*1",
           "minecraft:generic.knockback_resistance": "*1",
           "minecraft:horse.jump_strength": "*1",
