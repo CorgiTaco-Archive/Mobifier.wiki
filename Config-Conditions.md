@@ -27,3 +27,57 @@ This page will cover the available conditions that come shipped with Mobifier by
     }
   ]
 ```
+# Blocks Are Condition
+
+* This condition checks whether or not block(s) are at an offset position from the entity.
+
+```json
+{
+  "conditions_to_apply": [
+    {
+      "has": [
+        {
+          "is": [
+            "minecraft:snow_block"
+          ],
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "type": "mobifier:blocks_are"
+    }
+  ]
+}
+```
+
+# Blockstates Are Condition
+* This condition checks whether or not blockstate(s) are at an offset position from the entity.
+
+```json
+  "conditions_to_apply": [
+    {
+      "has": [
+        {
+          "is": [
+            {
+              "Name": "minecraft:oak_sapling",
+              "Properties": {
+                "stage": "0"
+              }
+            }
+          ],
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "type": "mobifier:blockstates_are"
+    }
+  ]
+```
+
