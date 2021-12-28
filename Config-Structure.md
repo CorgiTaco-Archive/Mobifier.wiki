@@ -8,12 +8,12 @@ The structure of the config is as follows:
     "minecraft:husk": [ // Specify the entity and a list of mobifications. Mobifications are applied in the order put here.
      // Entities may have multiple mobifications.
       { // Mobification 1 Starts here and will run first.
-        "dropDefaultTable": false, //If the conditions are met, drop the default loot table? (Only works on mob death) (This field is optional)
-        "xpMultiplier": "*2", // Modify the dropped xp by this value (Only works on mob death) (This field is optional)
-        "attributesMultipliers": { // Modify this mob's attributes if the conditions are met.
+        "drop_death_table": false, //If the conditions are met, drop the default loot table? (Only works on mob death) (This field is optional)
+        "xp_modifier": "*2", // Modify the dropped xp by this value (Only works on mob death) (This field is optional)
+        "attribute_modifier": { // Modify this mob's attributes if the conditions are met.
           "minecraft:generic.attack_damage": "*2" // We want to make husks hit 2x stronger if they're in a desert biome in the overworld.
         }
-        "conditionsRequiredToPass": [ // Required condition(s) for mobification to function. 
+        "conditions_to_apply": [ // Required condition(s) for mobification to function. 
           { // Condition 1 starts here
             "biome_category_is": [
               "desert"
@@ -29,11 +29,11 @@ The structure of the config is as follows:
         ]
       }, // Mobification 1 ends here
       { // Mobification 2 starts here. If mobification 1 was successful, this mobification will apply on top of mobification 1's changes. In this case we'll be adding 50 xp to the xp we multiplied in mobification 1 since those are the fields in common that were changed. Mobification 2 may still apply even if mobification 1 failed!
-        "xpMultiplier": "+50", // Modify the dropped xp by this value (Only works on mob death) (This field is optional)
-        "attributesMultipliers": {
+        "xp_modifier": "+50", // Modify the dropped xp by this value (Only works on mob death) (This field is optional)
+        "attribute_modifier": {
           "minecraft:generic.max_health": "*2.5" // If the husk is inside of a desert temple's bounding box, we want to make its health 2.5x stronger.
         }
-        "conditionsRequiredToPass": [
+        "conditions_to_apply": [
           {
             "structure_is": [
               "minecraft:desert_temple"
