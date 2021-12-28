@@ -81,3 +81,17 @@ This page will cover the available conditions that come shipped with Mobifier by
   ]
 ```
 
+# Chance Condition
+* Lets you argue a percentage chance of this condition passing based off the world's random
+```json
+{
+  "conditions_to_apply": [
+    {
+      "chance": 0.5,
+      "type": "mobifier:chance"
+    }
+  ]
+}
+```
+
+# 
