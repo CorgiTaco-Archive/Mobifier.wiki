@@ -17,15 +17,13 @@ x = Attribute
 
 `"==10"` (x is equal to 10)
 
-```
-"conditions_to_apply": [
-          {
-            "attribute_is": {
-              "minecraft:generic.max_health": ">=5" // Check whether or not the hp is above 5, if so the condition passes.
-            },
-            "type": "mobifier:attribute_comparator"
-          }
-        ]
-      }
-    ]
+```json
+  "conditions_to_apply": [
+    {
+      "attribute_is": {
+        "minecraft:generic.max_health": ">=5"
+      },
+      "type": "mobifier:attribute_is"
+    }
+  ]
 ```
