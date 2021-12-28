@@ -1,5 +1,3 @@
-# Config structure
-
 The structure of the config is as follows:
 
 ```json
