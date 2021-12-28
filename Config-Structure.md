@@ -11,7 +11,7 @@ The structure of the config is as follows:
         "attribute_modifier": { // Modify this mob's attributes if the conditions are met.
           "minecraft:generic.attack_damage": "*2" // We want to make husks hit 2x stronger if they're in a desert biome in the overworld.
         },
-        "conditions_to_apply": [ // Required condition(s) for mobification 1 to function. 
+        "conditions_to_apply": [ // Required condition(s) for mobification 1 to function. All conditions listed are required to apply this mobification
           { // Condition 1 starts here
             "biome_category_is": [
               "desert"
