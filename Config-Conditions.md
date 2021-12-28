@@ -136,6 +136,7 @@ This page will cover the available conditions that come shipped with Mobifier by
 # Has In Hand Condition
 * Let's you check what's in a mob's `MAIN_HAND` or `OFF_HAND`.
 * Each hand uses an [item stack check](https://github.com/CorgiTaco/Mobifier/wiki/Item-Stack-Check).
+* Requires all conditions specified to pass.
 ```json
   "conditions_to_apply": [
     {
@@ -153,6 +154,20 @@ This page will cover the available conditions that come shipped with Mobifier by
         }
       },
       "type": "mobifier:has_in_hand"
+    }
+  ]
+```
+
+# In Dimension Condition
+* Requires the mob to be in any of the specified dimensions to pass.
+```json
+  "conditions_to_apply": [
+    {
+      "dimension_is": [
+        "minecraft:overworld",
+        "minecraft:end"
+      ],
+      "type": "mobifier:dimension"
     }
   ]
 ```
