@@ -15,7 +15,7 @@ The structure of the config is as follows:
         }
         "conditionsRequiredToPass": [ // Required condition(s) for mobification to function. 
           { // Condition 1 starts here
-            "isBiomeCategory": [
+            "biome_category_is": [
               "desert"
             ],
             "type": "mobifier:biome_category"
