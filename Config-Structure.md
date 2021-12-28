@@ -2,7 +2,7 @@ The structure of the config is as follows:
 
 ```json
 {
-  "mobifier": { // A map of the entity type to its mobifications.
+  "mobifier": { // A map of the entity type or monster category to its mobifications.
     "minecraft:husk": [ // Specify the entity and a list of mobifications. Mobifications are applied in the order put here.
      // Entities may have multiple mobifications.
       { // Mobification 1 Starts here and will run first.
@@ -121,6 +121,24 @@ The structure of the config is as follows:
             "type": "mobifier:blocks_are"
           }
         ]
+      }
+    ],
+    // You can also argue by monster category. The accepted values are: `monster`, `creature`, `ambient`, `water_creature`, `water_ambient`, `misc`, and `axolotls`(1.17+)
+    "category/monster": [
+      {
+        "drop_death_table": false,
+        "conditions_to_apply": [
+          {
+            "biome_category_is": [
+              "the_end"
+            ],
+            "type": "mobifier:biome_category"
+          }
+        ],
+        "xp_modifier": "*2",
+        "attribute_modifier": {
+          "minecraft:generic.attack_damage": "*4"
+        }
       }
     ]
   }
