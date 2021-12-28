@@ -13,7 +13,7 @@ The structure of the config is as follows:
         "attribute_modifier": { // Modify this mob's attributes if the conditions are met.
           "minecraft:generic.attack_damage": "*2" // We want to make husks hit 2x stronger if they're in a desert biome in the overworld.
         }
-        "conditions_to_apply": [ // Required condition(s) for mobification to function. 
+        "conditions_to_apply": [ // Required condition(s) for mobification 1 to function. 
           { // Condition 1 starts here
             "biome_category_is": [
               "desert"
@@ -33,7 +33,7 @@ The structure of the config is as follows:
         "attribute_modifier": {
           "minecraft:generic.max_health": "*2.5" // If the husk is inside of a desert temple's bounding box, we want to make its health 2.5x more.
         }
-        "conditions_to_apply": [
+        "conditions_to_apply": [ // Required condition(s) for mobification 1 to function. 
           {
             "structure_is": [
               "minecraft:desert_temple"
