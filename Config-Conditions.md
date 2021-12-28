@@ -15,13 +15,14 @@ This page will cover the available conditions that come shipped with Mobifier by
 ```
 
 # Biome Category Condition
-This condition checks whether or not a the biome a mob is in is within the given biome category. The following biome categories are acceptable arguments: `none`, `taiga`, `extreme_hills`, `jungle`, `mesa`, `plains`, `savanna`, `icy`, `the_end`, `beach`, `forest`, `ocean`, `desert`, `river`, `swamp`, `mushroom`, `nether`, `underground` (1.17+)
+* This condition checks whether or not a the biome a mob is in is within the given biome category. The following biome categories are acceptable arguments: `none`, `taiga`, `extreme_hills`, `jungle`, `mesa`, `plains`, `savanna`, `icy`, `the_end`, `beach`, `forest`, `ocean`, `desert`, `river`, `swamp`, `mushroom`, `nether`, `underground` (1.17+).
+* Requires the mob to be in one of these biome categories to pass.
 ```json
   "conditions_to_apply": [
     {
-      "biome_category_is": {
+      "biome_category_is": [
         "icy"
-      },
+      ],
       "type": "mobifier:biome_category"
     }
   ]
