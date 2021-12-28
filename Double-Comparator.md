@@ -11,4 +11,4 @@ I.e: x = attribute
 
 ">13" (x greater than or equal to 13)
 
-"==10" (x is equal to 10)
+"==10.5" (x is equal to 10.5)
