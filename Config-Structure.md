@@ -25,18 +25,18 @@ The structure of the config is as follows:
           "minecraft:generic.luck": "*2"
         }
         "conditionsRequiredToPass": [ // Required condition(s) for mobification to function.
-          {
+          { // Condition 1 starts here
             "isBiomeCategory": [
               "desert"
             ],
             "type": "mobifier:biome_category"
-          },
-          {
+          }, // Condition 1 ends here
+          { // Condition 2 starts here
             "dimension_is": [
               "minecraft:overworld"
             ],
             "type": "mobifier:dimension"
-          }
+          } // Condition 2 ends here
         ]
       }
     ]
