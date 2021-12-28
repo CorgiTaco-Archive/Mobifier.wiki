@@ -186,3 +186,14 @@ This page will cover the available conditions that come shipped with Mobifier by
     }
   ]
 ```
+
+# Is Dead Or Dying Condition
+* Checks if the mob is dead or dying.
+* This condition has no fields.
+```json
+  "conditions_to_apply": [
+    {
+      "type": "mobifier:is_dead_or_dying"
+    }
+  ]
+```
