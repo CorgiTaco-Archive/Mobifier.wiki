@@ -123,7 +123,7 @@ The structure of the config is as follows:
         ]
       }
     ],
-    // You can also argue by monster category. The accepted values are: `monster`, `creature`, `ambient`, `water_creature`, `water_ambient`, `misc`, and `axolotls`(1.17+)
+    // You can also argue by monster category. The accepted values are: `monster`, `creature`, `ambient`, `water_creature`, `water_ambient`, `misc`, and `axolotls`(1.17+). These mobifiers will apply on top of any specified entity types with the matching mob category.
     "category/monster": [
       {
         "drop_death_table": false,
