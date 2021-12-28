@@ -8,24 +8,12 @@ The structure of the config is as follows:
     "minecraft:husk": [ // Specify the entity and a list of mobifications. Mobifications are applied in the order put here.
      // Entities may have multiple mobifications.
       { // Mobification 1 Starts here and will run first.
-        "dropDefaultTable": false, //If the conditions are met, drop the default loot table? (Only works on mob death)
-        "xpMultiplier": "*2", // Modify the dropped xp(on death) if the conditions are met.
+        "dropDefaultTable": false, //If the conditions are met, drop the default loot table? (Only works on mob death) (This field is optional)
+        "xpMultiplier": "*2", // Modify the dropped xp by this value (Only works on mob death) (This field is optional)
         "attributesMultipliers": { // Modify this mob's attributes if the conditions are met.
-          "minecraft:generic.movement_speed": "*1",
-          "minecraft:generic.attack_speed": "*1",
-          "minecraft:generic.attack_damage": "*2", // We want to make husks hit 2x stronger if they're in a desert.
-          "minecraft:generic.armor": "*1",
-          "minecraft:generic.knockback_resistance": "*1",
-          "minecraft:horse.jump_strength": "*1",
-          "minecraft:generic.max_health": "*1",
-          "minecraft:generic.armor_toughness": "*1",
-          "minecraft:generic.attack_knockback": "*1",
-          "minecraft:generic.follow_range": "*1",
-          "minecraft:generic.flying_speed": "*1",
-          "minecraft:zombie.spawn_reinforcements": "*1",
-          "minecraft:generic.luck": "*1"
+          "minecraft:generic.attack_damage": "*2" // We want to make husks hit 2x stronger if they're in a desert biome in the overworld.
         }
-        "conditionsRequiredToPass": [ // Required condition(s) for mobification to function.
+        "conditionsRequiredToPass": [ // Required condition(s) for mobification to function. 
           { // Condition 1 starts here
             "isBiomeCategory": [
               "desert"
@@ -39,7 +27,20 @@ The structure of the config is as follows:
             "type": "mobifier:dimension"
           } // Condition 2 ends here
         ]
-      }
+      }, // Mobification 1 ends here
+      { // Mobification 2 starts here
+        "attributesMultipliers": {
+          "minecraft:generic.max_health": "*2.5" // If the husk is inside of a desert temple's bounding box, we want to make its health 2.5x stronger.
+        }
+        "conditionsRequiredToPass": [
+          {
+            "structure_is": [
+              "minecraft:desert_temple"
+            ],
+            "type": "mobifier:inside_structure"
+          }
+        ]
+      } // Mobification 2 ends here
     ]
   }
 }
