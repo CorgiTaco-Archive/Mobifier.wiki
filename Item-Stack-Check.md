@@ -6,12 +6,11 @@ Item stack check lets you check the different properties of item (stacks).
 
 Example 1: Check if a diamond sword has a durabilty over 500 & if it has a greater than sharpness 1 enchantment.
 ```json
-      "item": "minecraft:diamond_sword",
-      "durability_is": ">500",
-      "enchantment_check": {
+   "item": "minecraft:diamond_sword",
+   "durability_is": ">500",
+   "enchantment_check": {
         "minecraft:sharpness": ">1"
-      }
-  }
+   }
 ```
 
 Example 2: Check if there's more than 32 torches.
