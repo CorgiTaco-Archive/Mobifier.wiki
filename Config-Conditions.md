@@ -197,3 +197,195 @@ This page will cover the available conditions that come shipped with Mobifier by
     }
   ]
 ```
+
+# Last Injurer By Type Has Condition
+* Checks the last mob to injure this mob's argued conditions by mob type.
+```json
+  "conditions_to_apply": [
+    {
+      "conditions_to_apply": {
+        "minecraft:zombie": [
+          {
+            "attribute_is": {
+              "minecraft:generic.max_health": ">=5"
+            },
+            "type": "mobifier:attribute"
+          }
+        ]
+      },
+      "type": "mobifier:last_injurer_by_type_has"
+    }
+  ]
+```
+
+# Last Injurer Has
+* Checks the last mob to injure this mob's argued conditions regardless of mob type.
+```json
+  "conditions_to_apply": [
+    {
+      "conditions_to_apply": [
+        {
+          "attribute_is": {
+            "minecraft:generic.max_health": ">=5"
+          },
+          "type": "mobifier:attribute"
+        }
+      ],
+      "type": "mobifier:last_injurer_has"
+    }
+  ]
+```
+
+# Lunar Phase Condition
+* Checks whether the current lunar phase is valid.
+```json
+  "conditions_to_apply": [
+    {
+      "is_valid_moon_phase": [
+        1,
+        3,
+        5
+      ],
+      "type": "mobifier:lunar_phase"
+    }
+  ]
+```
+
+# Player Inventory Condition
+* Only works if the mob being checked against is a player entity
+* Uses [item stack checks](https://github.com/CorgiTaco/Mobifier/wiki/Item-Stack-Check).
+* Requires all listed item stack checks to pass.
+
+```json
+  "conditions_to_apply": [
+    {
+      "has": [
+        {
+          "item": "minecraft:diamond_sword",
+          "durability_is": ">500",
+          "enchantment_check": {
+            "minecraft:sharpness": ">1"
+          }
+        },
+        {
+          "item": "minecraft:diamond_pickaxe",
+          "durability_is": ">1000",
+          "enchantment_check": {
+            "minecraft:unbreaking": ">2"
+          }
+        }
+      ],
+      "type": "mobifier:player_inventory_has"
+    }
+  ]
+```
+
+# Precipitation At Condition
+* Checks the precipitation at the player's position.
+* The `offset` field is an offset from the mob's position. This is an optional field.
+* `snow` determines whether it should be snowing at the precipitating position. This field is optional and set to `false` by default.
+```json
+  "conditions_to_apply": [
+    {
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "snow": true,
+      "type": "mobifier:precipitation_at"
+    }
+  ]
+```
+
+# See Sky At Condition
+* Checks whether or not the sky can be seen at the mob's position(can be offset with an optional `offset` field).
+* `offset` is an optional field.
+```json
+{
+  "conditions_to_apply": [
+    {
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "type": "mobifier:see_sky_at"
+    }
+  ]
+}
+```
+
+# Time of Day Condition
+* Checks the local day time between the specified time pairs. Several time ranges may be argued, only one is required to pass.
+* `day_length` is an optional field.
+```json
+  "conditions_to_apply": [
+    {
+      "times_of_day": [
+        {
+          "min_time": 10000,
+          "max_time": 12000
+        },
+        {
+          "min_time": 23000,
+          "max_time": 24000
+        },
+        {
+          "min_time": 0,
+          "max_time": 2500
+        }
+      ],
+      "type": "mobifier:time_of_day"
+    }
+  ]
+```
+
+# Wearing Condition
+* Let's you check what's in a mob's armor slots.
+* Each armor slot uses an [item stack check](https://github.com/CorgiTaco/Mobifier/wiki/Item-Stack-Check).
+* Requires all conditions with matching items in the armor slots to pass.
+```json
+  "conditions_to_apply": [
+    {
+      "is_wearing": [
+        {
+          "item": "minecraft:diamond_helmet",
+          "durability_is": ">500"
+        },
+        {
+          "item": "minecraft:diamond_chestplate",
+          "durability_is": ">500"
+        },
+        {
+          "item": "minecraft:diamond_leggings",
+          "durability_is": ">500"
+        },
+        {
+          "item": "minecraft:diamond_boots",
+          "durability_is": ">500"
+        }
+      ],
+      "type": "mobifier:wearing"
+    }
+  ]
+```
+# Y Range Condition
+* Checks whether or not the mob is in the specified Y Range(s) at the mob's position(can be offset with an optional `offset` field).
+```json
+  "conditions_to_apply": [
+    {
+      "y_range_is": [
+        {
+          "min_y": "0",
+          "max_y": "10"
+        },
+        {
+          "min_y": "246",
+          "max_y": "256"
+        }
+      ],
+      "type": "mobifier:y_range"
+    }
+  ]
+```
