@@ -133,27 +133,27 @@ This page will cover the available conditions that come shipped with Mobifier by
 }
 ```
 
-# Has In Hand Condition
-* Let's you check what's in a mob's `MAIN_HAND` or `OFF_HAND`.
-* Each hand uses an [item stack check](https://github.com/CorgiTaco/Mobifier/wiki/Item-Stack-Check).
-* Requires all conditions specified to pass.
+# Has Equipped Condition
+* Let's you check what's in a mob's `MAINHAND`, `OFFHAND`, `FEET`, `LEGS`, `CHEST`, or `HEAD` slots.
+* Each slots uses a list of [item stack checks](https://github.com/CorgiTaco/Mobifier/wiki/Item-Stack-Check).
+* Requires at least 1 condition in the specified equipment slot(s) to pass.
 ```json
   "conditions_to_apply": [
     {
-      "has_in_hand": {
-        "MAIN_HAND": {
+      "has_equipped": {
+        "MAINHAND": {
           "item": "minecraft:diamond_sword",
           "durability_is": ">500",
           "enchantment_check": {
             "minecraft:sharpness": ">1"
           }
         },
-        "OFF_HAND": {
+        "OFFHAND": {
           "item": "minecraft:torch",
           "stack_size_is": ">32"
         }
       },
-      "type": "mobifier:has_in_hand"
+      "type": "mobifier:has_equipped"
     }
   ]
 ```
@@ -341,35 +341,6 @@ This page will cover the available conditions that come shipped with Mobifier by
   ]
 ```
 
-# Wearing Condition
-* Let's you check what's in a mob's armor slots.
-* Each armor slot uses an [item stack check](https://github.com/CorgiTaco/Mobifier/wiki/Item-Stack-Check).
-* Requires all conditions with matching items in the armor slots to pass.
-```json
-  "conditions_to_apply": [
-    {
-      "is_wearing": [
-        {
-          "item": "minecraft:diamond_helmet",
-          "durability_is": ">500"
-        },
-        {
-          "item": "minecraft:diamond_chestplate",
-          "durability_is": ">500"
-        },
-        {
-          "item": "minecraft:diamond_leggings",
-          "durability_is": ">500"
-        },
-        {
-          "item": "minecraft:diamond_boots",
-          "durability_is": ">500"
-        }
-      ],
-      "type": "mobifier:wearing"
-    }
-  ]
-```
 # Y Range Condition
 * Checks whether or not the mob is in the specified Y Range(s) at the mob's position(can be offset with an optional `offset` field).
 ```json
