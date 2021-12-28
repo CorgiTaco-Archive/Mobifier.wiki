@@ -9,7 +9,7 @@ Example 1: Check if a diamond sword has a durabilty over 500 & if it has a great
    "item": "minecraft:diamond_sword",
    "durability_is": ">500",
    "enchantment_check": {
-        "minecraft:sharpness": ">1"
+     "minecraft:sharpness": ">1"
    }
 ```
 
