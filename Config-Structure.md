@@ -12,7 +12,7 @@ The structure of the config is as follows:
         "xp_modifier": "*2", // Modify the dropped xp by this value (Only works on mob death) (This field is optional)
         "attribute_modifier": { // Modify this mob's attributes if the conditions are met.
           "minecraft:generic.attack_damage": "*2" // We want to make husks hit 2x stronger if they're in a desert biome in the overworld.
-        }
+        },
         "conditions_to_apply": [ // Required condition(s) for mobification 1 to function. 
           { // Condition 1 starts here
             "biome_category_is": [
@@ -32,7 +32,7 @@ The structure of the config is as follows:
         "xp_modifier": "+50", // Modify the dropped xp by this value (Only works on mob death) (This field is optional)
         "attribute_modifier": {
           "minecraft:generic.max_health": "*2.5" // If the husk is inside of a desert temple's bounding box, we want to make its health 2.5x more.
-        }
+        },
         "conditions_to_apply": [ // Required condition(s) for mobification 2 to function. 
           {
             "structure_is": [
