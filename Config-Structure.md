@@ -42,6 +42,88 @@ The structure of the config is as follows:
           }
         ]
       } // Mobification 2 ends here
+    ],
+    // Next entity type along with its mobifiers
+    "minecraft:stray": [
+      {
+        "attribute_modifier": {
+          "minecraft:generic.attack_damage": "*2"
+        },
+        "conditions_to_apply": [
+          {
+            "biome_category_is": [
+              "icy"
+            ],
+            "type": "mobifier:biome_category"
+          },
+          {
+            "dimension_is": [
+              "minecraft:overworld"
+            ],
+            "type": "mobifier:dimension"
+          }
+        ]
+      },
+      {
+        "attribute_modifier": {
+          "minecraft:generic.movement_speed": "/2"
+        },
+        "conditions_to_apply": [
+          {
+            "has": [
+              {
+                "is": ["minecraft:sand"],
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ]
+              }
+            ],
+            "type": "mobifier:blocks_are"
+          }
+        ]
+      },
+      {
+        "attribute_modifier": {
+          "minecraft:generic.movement_speed": "*25"
+        },
+        "conditions_to_apply": [
+          {
+            "has": [
+              {
+                "is": ["minecraft:snow_block"],
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ]
+              }
+            ],
+            "type": "mobifier:blocks_are"
+          }
+        ]
+      },
+      {
+        "attribute_modifier": {
+          "minecraft:generic.movement_speed": "*25"
+        },
+        "conditions_to_apply": [
+          {
+            "has": [
+              {
+                "is": ["minecraft:snow"],
+                "offset": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "type": "mobifier:blocks_are"
+          }
+        ]
+      }
     ]
   }
 }
