@@ -1,4 +1,4 @@
-This page
+This page will cover the available conditions in Mobifier for Mobifier.
 # Attribute Condition
 The attribute condition lets you check a mob's current attributes such as HP or attack damage with a [double comparator](https://github.com/CorgiTaco/Mobifier/wiki/Double-Comparator).
 
