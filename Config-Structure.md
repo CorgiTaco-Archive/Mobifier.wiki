@@ -31,7 +31,7 @@ The structure of the config is as follows:
         "attribute_modifier": {
           "minecraft:generic.max_health": "*2.5" // If the husk is inside of a desert temple's bounding box, we want to make its health 2.5x more.
         },
-        "conditions_to_apply": [ // Required condition(s) for mobification 2 to function. 
+        "conditions_to_apply": [ // Required condition(s) for mobification 1 to function. 
           {
             "structure_is": [
               "minecraft:desert_temple"
