@@ -171,3 +171,18 @@ This page will cover the available conditions that come shipped with Mobifier by
     }
   ]
 ```
+
+# Inside Structure Condition
+* Checks whether or not a mob is inside a structure(or a structure piece if `in_piece` is true) by checking the mob's position against the structure's bounding box.
+* `in_piece` field is optional.
+```json
+  "conditions_to_apply": [
+    {
+      "structure_is": [
+        "minecraft:desert_pyramid"
+      ],
+      "in_piece": true,
+      "type": "mobifier:inside_structure"
+    }
+  ]
+```
