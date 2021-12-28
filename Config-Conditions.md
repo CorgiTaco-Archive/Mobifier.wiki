@@ -134,3 +134,25 @@ This page will cover the available conditions that come shipped with Mobifier by
 ```
 
 # Has In Hand Condition
+* Let's you check what's in a mob's `MAIN_HAND` or `OFF_HAND`.
+* Each hand uses an [item stack check](https://github.com/CorgiTaco/Mobifier/wiki/Item-Stack-Check).
+```json
+  "conditions_to_apply": [
+    {
+      "has_in_hand": {
+        "MAIN_HAND": {
+          "item": "minecraft:diamond_sword",
+          "durability_is": ">500",
+          "enchantment_check": {
+            "minecraft:sharpness": ">1"
+          }
+        },
+        "OFF_HAND": {
+          "item": "minecraft:torch",
+          "stack_size_is": ">32"
+        }
+      },
+      "type": "mobifier:has_in_hand"
+    }
+  ]
+```
