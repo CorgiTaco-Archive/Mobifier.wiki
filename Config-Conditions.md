@@ -132,3 +132,5 @@ This page will cover the available conditions that come shipped with Mobifier by
   ]
 }
 ```
+
+# Has In Hand Condition
