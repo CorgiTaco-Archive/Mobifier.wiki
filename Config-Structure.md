@@ -31,7 +31,7 @@ The structure of the config is as follows:
       { // Mobification 2 starts here. If mobification 1 was successful, this mobification will apply on top of mobification 1's changes. In this case we'll be adding 50 xp to the xp we multiplied in mobification 1 since those are the fields in common that were changed. Mobification 2 may still apply even if mobification 1 failed!
         "xp_modifier": "+50", // Modify the dropped xp by this value (Only works on mob death) (This field is optional)
         "attribute_modifier": {
-          "minecraft:generic.max_health": "*2.5" // If the husk is inside of a desert temple's bounding box, we want to make its health 2.5x stronger.
+          "minecraft:generic.max_health": "*2.5" // If the husk is inside of a desert temple's bounding box, we want to make its health 2.5x more.
         }
         "conditions_to_apply": [
           {
