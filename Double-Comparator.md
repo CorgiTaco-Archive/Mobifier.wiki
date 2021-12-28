@@ -1,4 +1,4 @@
-# Double Comparator
+
 Double comparators function like so:
 
 I.e: x = attribute
