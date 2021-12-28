@@ -94,4 +94,41 @@ This page will cover the available conditions that come shipped with Mobifier by
 }
 ```
 
-# 
+# Difficulty Condition
+* Let's you argue whether or not the world difficulty will let this condition pass.
+```json
+{
+  "conditions_to_apply": [
+    {
+      "difficulty_is": {
+        "PEACEFUL": false,
+        "EASY": true,
+        "NORMAL": true,
+        "HARD": true
+      },
+      "type": "mobifier:difficulty"
+    }
+  ]
+}
+```
+
+# Every Amount of Days Condition
+* Specify every amount of days that this condition will work. I.e: This condition only works on every 5th day(Day 5, 10, 15, 20, 25...)
+* `offset` & `day_length` fields are optional.
+* `offset` is a shift in days. I.e: `offset=2` would mean that if you specified the condition passes every 5 days, the condition would pass on the world's day 7, 13, 18, 23...
+* `amount_of_days` allows you to specify multiple values. I.e: If you specify `"amount_of_days": [5, 7]` the condition will pass every 5th & 7th day.
+```json
+{
+  "conditions_to_apply": [
+    {
+      "amount_of_days": [
+        5, 
+        7
+      ],
+      "offset": 3,
+      "day_length": 24000
+      "type": "mobifier:every_amount_of_days"
+    }
+  ]
+}
+```
