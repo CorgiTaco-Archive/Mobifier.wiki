@@ -252,6 +252,19 @@ This page will cover the available conditions that come shipped with Mobifier by
   ]
 ```
 
+# Mobifiers Passed Condition
+* Uses a double comparator against the number of previous mobifier(s) that have passed to determine whether or not this mobifier will pass. 
+* Is entirely useless if used in the first mobifier.
+```json
+  "conditions_to_apply": [
+    {
+      "mobifiers_passed_comparator": ">=1",
+      "type": "mobifier:mobifiers_passed"
+    }
+  ]
+```
+
+
 # Player Inventory Condition
 * Only works if the mob being checked against is a player entity
 * Uses [item stack checks](https://github.com/CorgiTaco/Mobifier/wiki/Item-Stack-Check).
