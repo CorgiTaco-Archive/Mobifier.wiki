@@ -2,7 +2,7 @@ The structure of the config is as follows:
 
 ```json
 {
-  "dump_registries": true, // If this is true, a `registryDump.txt` will be a file created in your config directory on server start up. This file will contain both the root registries and dynamic registries. (This field is optional and set to false by default)
+  "dump_registries": true, // If this is true, a `registryDump.txt` will be a file created in your config directory on server start up. This file will contain all of the entries in both the root registries and dynamic registries. (This field is optional and set to false by default)
   "mobifier": { // A map of the entity type or monster category to its mobifications.
     "minecraft:husk": [ // Specify the entity and a list of mobifications. Mobifications are applied in the order put here.
      // Entities may have multiple mobifications.
