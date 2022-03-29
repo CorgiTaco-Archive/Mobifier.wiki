@@ -32,7 +32,6 @@ This page will cover the available conditions that come shipped with Mobifier by
 * This condition checks whether or not block(s) are at an offset position from the entity.
 
 ```json
-{
   "conditions_to_apply": [
     {
       "has": [
@@ -50,7 +49,6 @@ This page will cover the available conditions that come shipped with Mobifier by
       "type": "mobifier:blocks_are"
     }
   ]
-}
 ```
 
 # Blockstates Are Condition
@@ -85,20 +83,17 @@ This page will cover the available conditions that come shipped with Mobifier by
 * Lets you argue a percentage chance of this condition passing based off the world's random.
 * Only works if the mob is dying.
 ```json
-{
   "conditions_to_apply": [
     {
       "chance": 0.5,
       "type": "mobifier:chance"
     }
   ]
-}
 ```
 
 # Difficulty Condition
 * Let's you argue whether or not the world difficulty will let this condition pass.
 ```json
-{
   "conditions_to_apply": [
     {
       "difficulty_is": {
@@ -110,7 +105,6 @@ This page will cover the available conditions that come shipped with Mobifier by
       "type": "mobifier:difficulty"
     }
   ]
-}
 ```
 
 # Every Amount of Days Condition
@@ -119,7 +113,6 @@ This page will cover the available conditions that come shipped with Mobifier by
 * `offset` is a shift in days. I.e: `offset=2` would mean that if you specified the condition passes every 5 days, the condition would pass on the world's day 7, 13, 18, 23...
 * `amount_of_days` allows you to specify multiple values. I.e: If you specify `"amount_of_days": [5, 7]` the condition will pass every 5th & 7th day.
 ```json
-{
   "conditions_to_apply": [
     {
       "amount_of_days": [
@@ -131,7 +124,6 @@ This page will cover the available conditions that come shipped with Mobifier by
       "type": "mobifier:every_amount_of_days"
     }
   ]
-}
 ```
 
 # Has Equipped Condition
@@ -316,7 +308,6 @@ This page will cover the available conditions that come shipped with Mobifier by
 * Checks whether or not the sky can be seen at the mob's position(can be offset with an optional `offset` field).
 * `offset` is an optional field.
 ```json
-{
   "conditions_to_apply": [
     {
       "offset": [
@@ -327,7 +318,6 @@ This page will cover the available conditions that come shipped with Mobifier by
       "type": "mobifier:see_sky_at"
     }
   ]
-}
 ```
 
 # Time of Day Condition
