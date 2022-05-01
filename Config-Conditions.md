@@ -14,7 +14,7 @@ This page will cover the available conditions that come shipped with Mobifier by
   ]
 ```
 
-# Biome Category Condition (1.16 only, replaced by [Biome Tag Condition](https://github.com/CorgiTaco/Mobifier/wiki/Config-Conditions#inside-configured-structure-tag-condition118-only) in 1.18+)
+# Biome Category Condition (1.16 only, replaced by [Biome Tag Condition](https://github.com/CorgiTaco/Mobifier/wiki/Config-Conditions#biome-tag-condition118-only) in 1.18+)
 * This condition checks whether or not the biome a mob is in is within the given biome category. The following biome categories are acceptable arguments: `none`, `taiga`, `extreme_hills`, `jungle`, `mesa`, `plains`, `savanna`, `icy`, `the_end`, `beach`, `forest`, `ocean`, `desert`, `river`, `swamp`, `mushroom`, `nether`, `underground` (1.17+).
 * Requires the mob to be in one of these biome categories to pass.
 ```json
