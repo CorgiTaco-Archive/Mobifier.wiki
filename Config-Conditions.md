@@ -14,8 +14,8 @@ This page will cover the available conditions that come shipped with Mobifier by
   ]
 ```
 
-# Biome Category Condition
-* This condition checks whether or not a the biome a mob is in is within the given biome category. The following biome categories are acceptable arguments: `none`, `taiga`, `extreme_hills`, `jungle`, `mesa`, `plains`, `savanna`, `icy`, `the_end`, `beach`, `forest`, `ocean`, `desert`, `river`, `swamp`, `mushroom`, `nether`, `underground` (1.17+).
+# Biome Category Condition (1.16 only, replaced by [Biome Tag Condition](https://github.com/CorgiTaco/Mobifier/wiki/Config-Conditions#biome-tag-condition) in 1.18+)
+* This condition checks whether or not the biome a mob is in is within the given biome category. The following biome categories are acceptable arguments: `none`, `taiga`, `extreme_hills`, `jungle`, `mesa`, `plains`, `savanna`, `icy`, `the_end`, `beach`, `forest`, `ocean`, `desert`, `river`, `swamp`, `mushroom`, `nether`, `underground` (1.17+).
 * Requires the mob to be in one of these biome categories to pass.
 ```json
   "conditions_to_apply": [
@@ -27,6 +27,20 @@ This page will cover the available conditions that come shipped with Mobifier by
     }
   ]
 ```
+
+# Biome Tag Condition
+* This condition checks whether or not the biome a mob is in is within the given biome tag.
+```json
+        "conditions_to_apply": [
+          {
+            "biome_tag_is": [
+              "minecraft:has_structure/desert_pyramid"
+            ],
+            "type": "mobifier:biome_tag"
+          }
+        ],
+```
+
 # Blocks Are Condition
 
 * This condition checks whether or not block(s) are at an offset position from the entity.
