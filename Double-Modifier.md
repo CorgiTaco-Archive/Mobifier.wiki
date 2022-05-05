@@ -4,7 +4,7 @@ I.e: x = attribute value
 
 Multiply: `"*15"` (x * 15)
 
-Addition: `"+105"` (x + 15)
+Addition: `"+105"` (x + 105)
 
 
 
