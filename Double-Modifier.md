@@ -1,0 +1,17 @@
+Double Modifiers function like so:
+
+I.e: x = attribute value
+
+Multiply: `"*15"` (x * 15)
+
+Addition: `"+105"` (x + 15)
+
+
+
+Division: `"/25"` (x / 15)
+
+Division Flipped: `"25/"` (15 / x)
+
+Subtraction: `"-12"` (x - 12)
+
+Subtraction Flipped: `"12-"` (12 - x)
