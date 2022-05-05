@@ -8,9 +8,9 @@ Addition: `"+105"` (x + 15)
 
 
 
-Division: `"/25"` (x / 15)
+Division: `"/25"` (x / 25)
 
-Division Flipped: `"25/"` (15 / x)
+Division Flipped: `"25/"` (25 / x)
 
 Subtraction: `"-12"` (x - 12)
 
